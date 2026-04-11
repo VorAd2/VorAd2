@@ -2,6 +2,8 @@
 <h1 align="center">Hi 👋, I'm Vitor</h1>
 <h3 align="center">A student developer interested in mathematics and data</h3>
 
+- 🏫 Federal University of Ceará (UFC)
+
 - 🏫 Federal Institute of Education, Science and Technology of Ceará (IFCE)
 
 - 📫 How to reach me **adrianovor@gmail.com**
