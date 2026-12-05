@@ -9,7 +9,7 @@
 - 📫 How to reach me **adrianovor@gmail.com**
 
 # Languages
-[![Languages](https://skillicons.dev/icons?i=dart,javascript)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,dart,javascript)](https://skillicons.dev)
 
 
 # Other Technologies
