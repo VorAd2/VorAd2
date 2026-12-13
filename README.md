@@ -1,5 +1,3 @@
-<img src='https://capsule-render.vercel.app/api?type=waving&height=130&color=5:d6c16d,70:2e434f' alt='header svg'/> 
-
 <p align="center">
   <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
 </p>
@@ -19,3 +17,5 @@
 
 # Other Technologies
 [![Tecnologies](https://skillicons.dev/icons?i=flutter,firebase,nodejs,expressjs,react,tailwind,git)](https://skillicons.dev)
+
+<img src='https://capsule-render.vercel.app/api?type=waving&height=130&color=80:d6c16d,40:2e434f&section=footer' alt='header svg'/> 
