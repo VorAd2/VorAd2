@@ -5,7 +5,7 @@
   </p>
 
   <p>
-    <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
+    <img src="output/bonsai.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
   </p>
 
   <p align="center">
