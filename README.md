@@ -1,6 +1,8 @@
 <img src='https://capsule-render.vercel.app/api?type=waving&height=130&color=5:d6c16d,70:2e434f' alt='header svg'/> 
 
-<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+<p align="center">
+  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Vitor</h1>
 <h3 align="center">A student developer interested in mathematics and data</h3>
