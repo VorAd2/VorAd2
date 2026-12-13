@@ -1,21 +1,33 @@
-<p align="center">
-  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
-</p>
+<div align="center">
+  <h1>👋 Hi, I'm <em>Vitor</em></h1>
+   <p align="center">
+    <em>Statistics&nbsp;·&nbsp;Probability&nbsp;·&nbsp;Still learning, still branching out</em>
+  </p>
 
-<h1 align="center">Hi 👋, I'm Vitor</h1>
-<h3 align="center">A student developer interested in mathematics and data</h3>
+  <p>
+    <img src="output/bonsai-growth.gif" width="300" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
+  </p>
 
-- 🏫 Federal University of Ceará (UFC)
+  <p align="center">
+    <a href="https://github.com/egorthinks/git-bonsai"><img alt="grown with git-bonsai" src="https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f" /></      a>
+  </p>
+</div>
 
-- 🏫 Federal Institute of Education, Science and Technology of Ceará (IFCE)
+---
 
-- 📫 How to reach me **adrianovor@gmail.com**
+## Education
 
-# Languages
-[![Languages](https://skillicons.dev/icons?i=python,dart,javascript)](https://skillicons.dev)
+* 🏛️ **Federal University of Ceará (UFC)** — `B.Sc. in Statistics` *(2026 – Present)*
+* 🏫 **Federal Institute of Education, Science and Technology of Ceará (IFCE)** — `Technical High School Diploma in Informatics` *(2022 – 2025)*
+* 📚 **Currently Studying:** *Calculus, Probability*
 
+---
 
-# Other Technologies
-[![Tecnologies](https://skillicons.dev/icons?i=flutter,firebase,nodejs,expressjs,react,tailwind,git)](https://skillicons.dev)
+## Tech Stack
 
-<img src='https://capsule-render.vercel.app/api?type=waving&height=130&color=80:d6c16d,40:2e434f&section=footer' alt='header svg'/> 
+* **Languages:**<br/>
+  [![Languages](https://skillicons.dev/icons?i=python,dart,javascript)](https://skillicons.dev)
+* **Other Technologies:**<br/>
+  [![Technologies](https://skillicons.dev/icons?i=flutter,firebase,nodejs,expressjs,react,tailwind,git)](https://skillicons.dev)
+
+<br/>
