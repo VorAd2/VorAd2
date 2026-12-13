@@ -27,6 +27,7 @@
 
 * **Languages:**<br/>
   [![Languages](https://skillicons.dev/icons?i=python,dart,javascript)](https://skillicons.dev)
+  
 * **Other Technologies:**<br/>
   [![Technologies](https://skillicons.dev/icons?i=flutter,firebase,nodejs,expressjs,react,tailwind,git)](https://skillicons.dev)
 
